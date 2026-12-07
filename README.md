@@ -336,6 +336,7 @@ Official support for MCP in API requests is supported by the following LLM provi
 - [Anthropic](https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector)
 - [OpenAI](https://platform.openai.com/docs/guides/tools-remote-mcp)
 - [Gemini](https://ai.google.dev/gemini-api/docs/function-calling?example=meeting#model_context_protocol_mcp)
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages over MCP and REST.
 
 Note that it's easier to get started with API Token, based authentication for these servers. See the [FAQs](#faqs) section for more details.
 
